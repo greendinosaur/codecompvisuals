@@ -1,0 +1,72 @@
+start,end,desc,dur,Screen,Mode,PS Code,start,end,polya
+135,148,,13,Task instructions,Reading,ORI,0:02:15,0:02:28,UN
+148,158,,10,Web,Reading,ORI,0:02:28,0:02:38,UN
+158,163,,5,Task instructions,Reading,ORI,0:02:38,0:02:43,UN
+163,176,,13,Web,Reading,ORI + ASU,0:02:43,0:02:56,UN
+176,233,,57,Task instructions,Reading,ORI,0:02:56,0:03:53,UN
+233,262,,29,Codebase,Reading,ORI,0:03:53,0:04:22,UN
+262,268,,6,Task instructions,Reading,ORI,0:04:22,0:04:28,UN
+268,289,,21,Codebase,Reading,ORI+ASK,0:04:28,0:04:49,UN
+289,300,,11,Task instructions,Reading,ORI,0:04:49,0:05:00,UN
+300,335,,35,Codebase,Testing,TOP,0:05:00,0:05:35,UN
+335,352,,17,Codebase,Reading,DEB3,0:05:35,0:05:52,ACT
+352,360,,8,Codebase,Testing,TOP+HYP,0:05:52,0:06:00,UN
+360,430,,70,Codebase,Reading,SEA,0:06:00,0:07:10,UN
+430,437,,7,Codebase,Testing,DEB3,0:07:10,0:07:17,ACT
+437,453,,16,Codebase,Testing,,0:07:17,0:07:33,ACT
+453,480,,27,Codebase,Reading,SEA+HYP,0:07:33,0:08:00,ACT
+480,502,,22,Codebase,Reading,SEA+DEB3,0:08:00,0:08:22,ACT
+502,515,,13,Codebase,Testing,DEB3,0:08:22,0:08:35,ACT
+515,568,,53,Codebase,Testing,DEB3,0:08:35,0:09:28,ACT
+568,621,,53,Codebase,Searching/Asking,SEA,0:09:28,0:10:21,UN
+621,627,,6,Codebase,Testing,DEB3,0:10:21,0:10:27,ACT
+627,636,,9,Codebase,Testing,DEB3,0:10:27,0:10:36,ACT
+636,661,,25,Codebase,Testing,DEB3,0:10:36,0:11:01,ACT
+661,668,,7,Codebase,Testing,DEB3+AHA,0:11:01,0:11:08,ACT
+668,694,,26,Codebase,Reading,ASU,0:11:08,0:11:34,MP
+694,702,,8,Task instructions,Reading,ORI,0:11:34,0:11:42,UN
+702,715,,13,Codebase,Reading,ORI,0:11:42,0:11:55,UN
+715,748,,33,Codebase,Writing,SOL,0:11:55,0:12:28,ACT
+748,836,,88,Codebase,Writing,REU,0:12:28,0:13:56,ACT
+836,858,,22,Web,Searching/Asking,,0:13:56,0:14:18,ACT
+858,868,,10,Web,Searching/Asking,,0:14:18,0:14:28,ACT
+868,887,,19,Codebase,Writing,SOL,0:14:28,0:14:47,ACT
+887,900,,13,Codebase,Reading,SEA,0:14:47,0:15:00,UN
+900,969,,69,Codebase,Writing,SOL,0:15:00,0:16:09,ACT
+969,972,,3,Codebase,Reading,ASU,0:16:09,0:16:12,MP
+972,1078,,106,Codebase,Writing,SOL,0:16:12,0:17:58,ACT
+1078,1085,,7,Task instructions,Reading,ORI,0:17:58,0:18:05,UN
+1085,1100,,15,Codebase,Reading,SEA + AHA,0:18:05,0:18:20,UN
+1100,1115,,15,Task instructions,Reading,ORI,0:18:20,0:18:35,UN
+1115,1142,,27,Codebase,Reading,ORI,0:18:35,0:19:02,UN
+1142,1193,,51,Codebase,Writing,SOL,0:19:02,0:19:53,ACT
+1193,1245,,52,Codebase,Testing,DEB3,0:19:53,0:20:45,ACT
+1245,1246,,1,Task instructions,Reading,AHA,0:20:45,0:20:46,ACT
+1246,1287,,41,Codebase,Writing,SOL + PAT,0:20:46,0:21:27,ACT
+1287,1308,,21,Codebase,Reading,SEA,0:21:27,0:21:48,UN
+1308,1309,,1,Codebase,Reading,BOT,0:21:48,0:21:49,UN
+1309,1312,,3,Codebase,Reading,DCO,0:21:49,0:21:52,MP
+1312,1348,,36,Codebase,Reading,SEA + ORI,0:21:52,0:22:28,UN
+1348,1349,,1,Codebase,Reading,AHA,0:22:28,0:22:29,ACT
+1349,1370,,21,Codebase,Reading,DCO,0:22:29,0:22:50,MP
+1370,1398,,28,Codebase,Writing,SOL,0:22:50,0:23:18,ACT
+1398,1403,,5,Codebase,Reading,ORI,0:23:18,0:23:23,UN
+1403,1478,,75,Codebase,Writing,SOL,0:23:23,0:24:38,ACT
+1478,1521,,43,Codebase,Reading,WHA + DEC,0:24:38,0:25:21,ACT
+1521,1586,,65,Codebase,Writing,SOL +ASU,0:25:21,0:26:26,ACT
+1586,1587,,1,Codebase,Writing,PAT,0:26:26,0:26:27,MP
+1587,1620,,33,Codebase,Writing,SOL,0:26:27,0:27:00,ACT
+1620,1664,,44,Codebase,Reading,SEA,0:27:00,0:27:44,UN
+1664,1665,,1,Codebase,Reading,ASK,0:27:44,0:27:45,UN
+1665,1743,,78,Codebase,Writing,SOL + REU,0:27:45,0:29:03,ACT
+1743,1768,,25,Codebase,Reading,BOT,0:29:03,0:29:28,UN
+1768,1779,,11,Codebase,Reading,DCO,0:29:28,0:29:39,MP
+1779,1800,,21,Codebase,Reading,SEA,0:29:39,0:30:00,UN
+1800,1825,,25,Codebase,Writing,SOL + REU,0:30:00,0:30:25,ACT
+1825,1829,,4,Codebase,Reading,SEA,0:30:25,0:30:29,UN
+1829,1854,,25,Codebase,Reading,BOT,0:30:29,0:30:54,UN
+1854,1855,,1,Codebase,Writing,SOL,0:30:54,0:30:55,ACT
+1855,1875,,20,Codebase,Reading,BOT,0:30:55,0:31:15,UN
+1875,1876,,1,Codebase,Reading,HYP,0:31:15,0:31:16,MP
+1876,1880,,4,Codebase,Writing,SOL+REU,0:31:16,0:31:20,ACT
+1880,1893,,13,Codebase,Testing,RUN,0:31:20,0:31:33,LB

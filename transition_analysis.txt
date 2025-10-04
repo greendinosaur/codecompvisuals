@@ -1,0 +1,16 @@
+STATE TIMES
+============================================================
+ACT: 1047.00 seconds
+LB: 13.00 seconds
+MP: 66.00 seconds
+UN: 632.00 seconds
+
+STATE TRANSITIONS
+============================================================
+ACT → LB: 1 transitions
+ACT → MP: 4 transitions
+ACT → UN: 10 transitions
+MP → ACT: 4 transitions
+MP → UN: 3 transitions
+UN → ACT: 11 transitions
+UN → MP: 3 transitions
